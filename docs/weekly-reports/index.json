@@ -1,6 +1,10 @@
 {
   "reports": [
     {
+      "date": "2026-12-07",
+      "version": "c78f86db94df894d"
+    },
+    {
       "date": "2026-12-01",
       "version": "0a0dd2a83acdd934"
     },
