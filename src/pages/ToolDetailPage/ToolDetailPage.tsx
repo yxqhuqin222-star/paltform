@@ -151,7 +151,7 @@ export default function ToolDetailPage() {
               <ol className="list-decimal space-y-2 pl-5">
                 <li>选择一份高中周报底表和数据日期。</li>
                 <li>关闭 Mac 上的总表，点击「上传并更新总表」。</li>
-                <li>点击「导出渠道图片」，将所选日期的图片 ZIP 保存到 Mac 的「下载」文件夹。</li>
+                <li>点击「导出渠道图片」，将 ZIP 保存到 Mac 的「下载」文件夹。如果页面提示由浏览器下载，请在浏览器的下载记录中查看。</li>
               </ol>
             ) : isJuniorReport ? (
               <ol className="list-decimal space-y-2 pl-5">
