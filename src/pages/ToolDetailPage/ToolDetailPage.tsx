@@ -8,7 +8,7 @@ import { useToolboxStore } from '@/hooks/use-toolbox-store';
 import ToolIcon from '@/components/ToolIcon';
 import WeeklyReportDownloads from './WeeklyReportDownloads';
 
-const LOCAL_WEEKLY_REPORT_URL = 'http://127.0.0.1:8015/#/tool/5';
+const LOCAL_WEEKLY_REPORT_URL = 'http://127.0.0.1:8015/#/tool/high-school-weekly-report';
 const LOCAL_JUNIOR_REPORT_URL = 'http://127.0.0.1:8015/#/tool/junior-weekly-report';
 
 export default function ToolDetailPage() {
@@ -149,9 +149,9 @@ export default function ToolDetailPage() {
           <CardContent className="text-sm text-muted-foreground space-y-2">
             {isWeeklyReport ? (
               <ol className="list-decimal space-y-2 pl-5">
-                <li>选择「渠道价体底表」「渠道价体-年级底表」和数据日期。</li>
+                <li>选择一份高中周报底表和数据日期。</li>
                 <li>关闭 Mac 上的总表，点击「上传并更新总表」。</li>
-                <li>点击「导出四张图片」，下载所选日期的总计和渠道图片 ZIP。</li>
+                <li>点击「导出渠道图片」，将所选日期的图片 ZIP 保存到 Mac 的「下载」文件夹。</li>
               </ol>
             ) : isJuniorReport ? (
               <ol className="list-decimal space-y-2 pl-5">

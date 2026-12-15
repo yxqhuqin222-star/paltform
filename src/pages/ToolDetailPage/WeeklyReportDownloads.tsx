@@ -36,7 +36,7 @@ export default function WeeklyReportDownloads() {
             <li key={date} className="flex flex-wrap items-center gap-x-4 gap-y-2 py-3 text-sm">
               <time dateTime={date} className="font-medium">{date}</time>
               <a className="text-primary underline underline-offset-4" href={`./weekly-reports/${date}.xlsx?v=${version}`} download>下载 Excel</a>
-              <a className="text-primary underline underline-offset-4" href={`./weekly-reports/${date}.zip?v=${version}`} download>下载四张图片</a>
+              <a className="text-primary underline underline-offset-4" href={`./weekly-reports/${date}.zip?v=${version}`} download>下载图片 ZIP</a>
             </li>
           ))}
         </ul>

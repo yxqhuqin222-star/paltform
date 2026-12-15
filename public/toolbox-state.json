@@ -61,7 +61,7 @@
     {
       "id": "weekly-report",
       "name": "高中周报",
-      "description": "上传两份底表，更新总表并导出周报图片",
+      "description": "上传一份高中周报底表，按渠道导出图片",
       "icon": "logos/62f4eb9ac022c1ad-whale-16.png",
       "category": "实用工具",
       "type": "builtin",
