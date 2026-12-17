@@ -156,7 +156,8 @@ export default function ToolDetailPage() {
             ) : isJuniorReport ? (
               <ol className="list-decimal space-y-2 pl-5">
                 <li>在运行周报的 Mac 上打开「启动本地平台.command」。</li>
-                <li>上传一份最新流量期次的 Excel，再点击「下载 PNG」。同渠道的价体会在图片中并排展示。</li>
+                <li>上传最新流量期次底表，继续使用原有的历史期次和图片导出功能。</li>
+                <li>要生成全渠道对比图，在本地服务的「全渠道对比图」区域单独选择最新渠道价体明细表，再点击「导出全渠道对比图」。主动加微率直接读取本次最新表。</li>
               </ol>
             ) : tool.type === 'placeholder' ? (
               <>

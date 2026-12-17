@@ -27,7 +27,7 @@ export const WEEKLY_REPORT_TOOL: ITool = {
 export const JUNIOR_WEEKLY_REPORT_TOOL: ITool = {
   id: 'junior-weekly-report',
   name: '初中周报',
-  description: '上传最新期次的 Excel，导出渠道价体横排图',
+  description: '上传最新表，导出渠道价体图和全渠道主动加微率、成本对比图',
   icon: 'logos/62f4eb9ac022c1ad-whale-16.png',
   category: '实用工具',
   type: 'builtin',
